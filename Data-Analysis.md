@@ -77,7 +77,7 @@ So now we examine the full charge: How much energy was stored within the pack? D
 <img  src="pictures/ED4_FullCharge_kWh.png" />
 <p/>
 
-With a curve fit we can predict the maximum capacity / energy of the battery. To get a fit for the Ah a linear fit will be sufficient, showing a capacity of at least **<nobr>51.07 ± 0.01 Ah.</nobr>** To extrapolate the energy we get a good, reliable prediction when using a cubic fit that results in a total energy of at least **<nobr>18.45 ± 0.5 kWh</nobr>** for the complete pack.
+With a curve fit we can predict the maximum capacity / energy of the battery. To get a fit for the amp-hours a linear fit will be sufficient, showing a capacity of at least **<nobr>51.07 ± 0.01 Ah.</nobr>** To extrapolate the energy we get a good, reliable prediction when using a cubic fit that results in a total energy of at least **<nobr>18.45 ± 0.05 kWh</nobr>** for the complete pack.
 
 The usable energy window is limited to about 16.3kWh and reflected by the user SOC in the dashboard. Take a look at the slope for both values. The SOC will increase in full steps of 1%, whereas the energy counter can also decrease during the charging. It will reflect the actual usable energy and losses of the continuous balancing is definitely included.
 
