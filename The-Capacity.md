@@ -29,7 +29,7 @@ and if we look at the cell values, we get those readouts:
 The initial and current estimate is also found within the BMS data:  
 `Capacity : 55.861 (INIT), 55.861 (EST)`
 
-The total, chemical voltage range is defined by two variables as: 2504mV to 4194mV implying a mid voltage of 3349mV per Cell and 321.5V for the pack. With the window for the usable capacity moving during aging, this mid voltage is not fixed and it seems that the middle of the chemical range was chosen for a normalization:
+The total, chemical voltage range is defined by two variables as: 2504mV to 4194mV implying a mid voltage of 3349mV per Cell and 321.5V for the pack. With the window for the usable capacity moving during aging, the actual mid voltage is not fixed and it seems that the middle of the chemical range was chosen for a normalization:
 
 **The Qmax of 18816Wh divided by 321.5V will imply 58,526Ah, so let's calculate the capacity with this value:**
 

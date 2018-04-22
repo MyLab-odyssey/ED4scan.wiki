@@ -36,11 +36,17 @@ Fraunhofer IISB, Erlangen also developed a similar subsystem (for 7.4kW):
 
 [Conference Paper: Modular Design for 22kW Charger](https://www.researchgate.net/publication/282136545_A_22_kW_On-board_Charger_for_Automotive_Applications_Based_on_a_Modular_Design?enrichId=rgreq-6f0bd0715edee18f08809b23170b7607-XXX&enrichSource=Y292ZXJQYWdlOzI4MjEzNjU0NTtBUzoyOTY4MjkzNjQyNjA4NjZAMTQ0Nzc4MTA0Mzc5Nw%3D%3D&el=1_x_2&_esc=publicationCoverPdf) and [3.7kW Module Specifications](https://www.iisb.fraunhofer.de/content/dam/iisb2014/en/Documents/Research-Areas/vehicle_electronics/FraunhoferIISB_ProductSheet_FE_3k7W-Onboard-Battery-Charger_www.pdf)
 
-Charger behavior during charge:
+## Charger behavior during 4.6 kW charge:
 
 <p align="left">
 <img  src="pictures/ED4_FullCharge_4.6kW.png" />
 <p/>
+
+<p align="left">
+<img  src="pictures/ED4_Charge_4.6kW_25C.png" />
+<p/>
+
+## Charger behavior during 7 kW charge:
 
 <p align="left">
 <img  src="pictures/ED4_FullCharge_7kW.png" />
