@@ -6,7 +6,7 @@ The BMS does provide a lookup table for the Open Circuit Voltages (OCV) of the c
 
 We have seen that the `rSOC` is doing well of describing the Ah capacity of the pack during charging. If we think of the `rSOC` as representation of the amp hours (Ah) we can integrate the area under the OCV curve and will get the **Qmax** energy of the system:
 
-||[1], Unsuable|[2], Reserve|[3], FCC|[4], Headroom|Q max|Energy Window||
+||[1], Unusable|[2], Reserve|[3], FCC|[4], Headroom|Q max|Energy Window||
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**%**|1.891|3.146|89.507|5.456|100|**FCC+[2]+[4]**|**Measured**|
 |**Ah**|0.988|1.644|46.760|2.850|52.242|**51.254**|51.07|
@@ -33,12 +33,12 @@ The total, chemical voltage range is defined by two variables as: 2504mV to 4194
 
 **The Qmax of 18816Wh divided by 321.5V will imply 58,526Ah, so let's calculate the capacity with this value:**
 
-||[1], Unsuable|[2], Reserve|[3], FCC|[4], Headroom|Q max|Usable Window||
+||[1], Unusable|[2], Reserve|[3], FCC|[4], Headroom|Q max|Usable Window||
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**%**|1.891|3.146|89.507|5.456|100|**FCC + [4]**|**Estimate by BMS**|
 |**Ah**|1,107|1.841|52,385|3,193|58.526|**55,578**|55,861|
 
- When we subtract the unusable **1,107Ah** we get **57,413Ah**. So the BMS seems to show the capacity related to **Qmax and the usable chemical capacity**. If we take the bottom buffer into account, we can further substract **1.841Ah** that result in **55,578Ah** for the **FCC + Headroom [4] as the possible usable energy window**.
+ When we subtract the unusable **1,107Ah** we get **57,413Ah**. So the BMS seems to show the capacity related / normalized to **Qmax as the total chemical capacity**. If we take the bottom buffer into account, we can further substract **1.841Ah** that result in **55,578Ah** for the **FCC + Headroom [4] as the possible usable energy window**.
 
  **In my opinion those numbers make sense and seem to fit for my measurement quality and analysis, but:**
 >**If you have a better interpretation, please post it in the issues section - Thanks!**
