@@ -38,7 +38,7 @@ The total, chemical voltage range is defined by two variables as: 2504mV to 4194
 |**%**|1.891|3.146|89.507|5.456|100|**FCC + [4]**|**Estimate by BMS**|
 |**Ah**|1,107|1.841|52,385|3,193|58.526|**55,578**|55,861|
 
- When we subtract the unusable **1,107Ah** we get **57,413Ah**. So the BMS seems to show the capacity related / normalized to **Qmax as the total chemical capacity**. If we take the bottom buffer into account, we can further substract **1.841Ah** that result in **55,578Ah** for the **FCC + Headroom [4] as the possible usable energy window**.
+ When we subtract the unusable **1,107Ah** we get **57,413Ah**. So the BMS seems to show the capacity related / normalized to **Qmax as the total chemical capacity**. If we take the bottom buffer into account, we can further subtract **1.841Ah** that result in **55,578Ah** for the **FCC + Headroom [4] as the possible usable energy window**.
 
  **In my opinion those numbers make sense and seem to fit for my measurement quality and analysis, but:**
 >**If you have a better interpretation, please post it in the issues section - Thanks!**
