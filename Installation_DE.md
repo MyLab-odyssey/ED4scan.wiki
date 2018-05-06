@@ -1,14 +1,14 @@
 **Kurzanleitung ED4scan-Installation**
 
-1. [Arduino IDE herunterladen](https://www.arduino.cc/en/Main/Software) und installieren
+1. [Arduino IDE herunterladen](https://www.arduino.cc/en/Main/Software) und installieren, starten und wieder schließen (zur ersten Initialisierung / Anlage der IDE Pfade / Dateien).
 
 2. Den [ED4scan-Code von Github herunterladen](https://github.com/MyLab-odyssey/ED4scan) und in entsprechende Verzeichnisse bewegen:
 
 	Bei Windows und OS X erstellt die Arduino-Software, **nach der Installation und dem ersten Start**, ein „Arduino“-Verzeichnis im „Dokumente“-Ordner des jeweiligen Nutzers. Darin bitte die Daten von Github so ablegen:<p align="left">
 	<img  src="pictures/ED4scan_folder_structure.png" />
 	<p/>
-	
-3. Die Arduino-Entwicklungsumgebung (IDE) starten **und sich damit vertraut machen!**
+
+3. Die Arduino-Entwicklungsumgebung (IDE) wieder starten **und sich damit vertraut machen!**
 
   Zum Beispiel für einen ersten Test den „Blink“-Sketch (Sketch = kleines Testprogramm) laden:
   - Datei > Beispiele > 01. Basics > Blink
@@ -21,7 +21,7 @@
 
   Den Sketch ("Blink") kompilieren und hochladen (1). Blinkt die LED am Board? Wurden Fehler gemeldet?
 
-4. `EB4scan.ino` öffnen (Datei > Sketchbook > sketches > ED4scan > ED4scan) und auf den Arduino hochladen.
+4. `ED4scan.ino` öffnen (Datei > Sketchbook > sketches > ED4scan > ED4scan) und auf den Arduino hochladen.
 
 5. Als ersten Test den seriellen Monitor (2) starten. **(Zeilenumbruch (CR) und Baudrate 115200 überprüfen / einstellen).**
 
