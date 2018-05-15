@@ -24,7 +24,7 @@ ED4scan will present the collected data in sections for better readability. Here
     On-board voltage of the 12V-battery and the DC/DC (while car is activated). Including current, power and load ratio of the DC/DC output.
 
     `EV   : OFF, slow CHG, 87.0, 11.5, 0.0 kW`
-    Status of the EV [ON/OFF], status of HV-System [ON/OFF/slow CHG/fast CHG] and power values of the battery: max. capable, max. regeneration, max. charging. These values will vary by the driving condition, SOC and temperature!
+    Status of the EV [ON/OFF], status of HV-System [ON/OFF/slow CHG/CHG] and power values of the battery: max. capable, max. regeneration, max. charging. These values will vary by the driving condition, SOC and temperature!
 
   * **Cellvoltages from the BMS**
 
@@ -36,7 +36,7 @@ ED4scan will present the collected data in sections for better readability. Here
     `Ri in,out: 132, 132 mOhm`
     Actual internal resistance of the complete Battery.
 
-    `Balancing: 800, XOR: 0` I suspect this to be the Balancing Status. HEX-Values >800 indicate that balancing is needed. XOR value for testing purpose of balancing activity.
+    `Balancing: 800, XOR: 0` I suspect this to be the Balancing Status. HEX-Values >=800 indicate that balancing is active. 800 will indicates minimal activity. XOR value for testing the balancing-mode of all cells.
 
   * **High Voltage Contactor**
 
@@ -53,7 +53,7 @@ ED4scan will present the collected data in sections for better readability. Here
     `module 2:  11, 11, 11, 11, 11, 11, 10, 10, 10`  
     `module 3:  10, 11, 10, 10, 10, 10, 10, 10, 10`   
     `   mean : 10, min : 10, max : 11`  
-    Temperatures of the battery system. Each Module has nine thermal sensors. The range is currently not clear, because by design the active cooling system will keep the temperature below a certain value -> this still has be reverse-engineered in summer ;-)
+    Temperatures of the battery system. Each Module has nine thermal sensors.
 
   * **Capacity Measurement of the BMS**
 

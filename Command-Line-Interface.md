@@ -69,7 +69,7 @@ See `help` (or `?`) for a list (not complete) of useful commands. The list is se
 
 |Command and Default Option| Description|
 |:---|:---|
-|set cap_mode [1/**2**]| configure display of cell capacities: [1] in As/10, [2] in As/100|
+|set cap_mode [1/**2**]| configure display of cell capacities: [1] for dSOC mode, [2] for continuous mode (CONT)|
 |set cv [**on**/off]| control output of individual **C**ell **V**oltages / capacities|
 |set ecu_list [on/**off**]| show ECU HW-/SW-revision and ID with `info` CMD|
 |CMD option: [-yes] | **YOU ACCEPT ALL CONSEQUENCES AND THE USAGE IS SOLELY AT YOUR OWN RISK:**|
@@ -121,7 +121,7 @@ With the `bms ocv` command you get the readout of the OCV lookup table stored in
 
 ```
 ---->>Battery SOH<<----------------------
-SOH : 100 %, 57.167 Ah
+SOH : 100.0 %, 57.167 Ah
 ```
 
 
