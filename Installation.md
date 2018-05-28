@@ -9,6 +9,8 @@ Hints how to set up the Arduino-IDE, install the project files and program the A
 <p align="left">
 <img  src="pictures/ED4scan_folder_structure.png" /><p/>
 
-4. If the Arduino-IDE was running close and reopen it. Load the ´ED4scan.ino´ sketch, compile and flash it.
+4. If the Arduino-IDE was running close and reopen it. Load the ´ED4scan.ino´ sketch.
 
-5. [[Analyze your battery|Use-ED4scan]]...
+5. Edit the `boolean const FASTCHG = false;` in file `_OBL_dfs.h` to your needs (`false` for 7kW charger and `true` for the 22kW option). Then compile and flash it.
+
+6. [[Analyze your battery|Use-ED4scan]]...

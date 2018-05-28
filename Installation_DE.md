@@ -21,9 +21,11 @@
 
   Den Sketch ("Blink") kompilieren und hochladen (1). Blinkt die LED am Board? Wurden Fehler gemeldet?
 
-4. `ED4scan.ino` öffnen (Datei > Sketchbook > sketches > ED4scan > ED4scan) und auf den Arduino hochladen.
+4. `ED4scan.ino` öffnen (Datei > Sketchbook > sketches > ED4scan > ED4scan)
 
-5. Als ersten Test den seriellen Monitor (2) starten. **(Zeilenumbruch (CR) und Baudrate 115200 überprüfen / einstellen).**
+5. In der Datei `_OBL_dfs.h` die Konstante `boolean const FASTCHG = false;` für den Ladertyp anpassen (`false` für den 7kW Lader und `true` für die 22kW Option). Programm kompilieren und auf den Arduino hochladen.
+
+6. Als ersten Test den seriellen Monitor (2) starten. **(Zeilenumbruch (CR) und Baudrate 115200 überprüfen / einstellen).**
 
 	Wenn die Ausgabe `Connect to OBD port - Waiting for CAN-Bus` erkennbar ist, das CAN-Shield mit dem ODB-Port verbinden. Wenn eine Verbindung besteht wird `CONNECTED` (= verbunden) angezeigt und eine Statusübersicht dargestellt. Nun können weitere Abfragen mittels Befehlseingabe (oberste Eingabezeile im seriellen Monitor) ausgeführt werden.
 
