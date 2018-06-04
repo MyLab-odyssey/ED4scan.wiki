@@ -57,9 +57,10 @@ ED4scan will present the collected data in sections for better readability. Here
 
   * **Capacity Measurement of the BMS**
 
+    `Measured : 57.389, 57.411 (SOH)`
+    The first value will show the measured capacity, depending on the used method (CONT or dSOC). The second value is the estimated capacity reflected by the SOH algorithm. This value should be identical to the `bms soh` readout, done by another query.
     >**These values do not indicate the real charge!** They seem to be based upon reference values / temperature data **and reflect the total, electrochemical energy stored in the battery - not the usable window for driving!**
 
-    `Measured : 57.389, 57.411 (dSOC)`  
     `Estimate : 0.722 of 0.722, 0 day(s)`   
     The BMS does monitor the capacity of all individual cells during charge. It will show the number of days since the last successful measurement:  
     `0 day(s)` indicate refreshed values. This counter is reset by the BMS itself and can not manually be altered. The quality of the measurement will be estimated. Values >0.8 indicate a very good, reliable result. The quality will be improved by a large ∆SOC. During driving the actual estimate (1st value) will indicate that the BMS is keeping track of the usable capacity. If this will differer significant from the measured value the pack/cells are drifting apart - so keep an eye on the balancing...
