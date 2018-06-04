@@ -8,7 +8,7 @@ The commands consist of the **submenu**, the desired **command** and some option
 - `bms all` to enter the `BMS>>` submenu and run the `all` subcommand.
 - `log on 10` to activate logging, with an interval of 10 seconds.
 
-See `help` (or `?`) for a list (not complete) of useful commands. The list is sensitive to the active submenu.
+See `?` for a list (not complete) of useful commands. The list is sensitive to the active submenu.
 
 - **In every submenu you can enter a complete command like:  
 `obc t` to switch to the other submenu and get the requested readout.**  
@@ -19,17 +19,17 @@ See `help` (or `?`) for a list (not complete) of useful commands. The list is se
 
 |Command | Description|
 |:-------|:-----------|
-|help, ? | get a list of the available commands.  |
+|?       | get a list of the available commands.  |
 |        |**If you are tight on memory, set the HELP constant to zero (in ED4scan.h)**|
 |bms     | enter the bms submenu|
 |obc     | submenu for on-board charger|
 |tcu     | submenu for the telecommunication unit|
 |all     | run all available tests in sequence|
 |set     | config some options, see list|
-|log     | start / stop logging of data|
+|log     | start / stop logging of data and optional interval [t] in seconds|
 |info    | show some config data and logging status|
 |#       | show real time data (like splash screen)|
-|..      | goto main menu|
+|..      | go back to main menu|
 
 ### **BMS submenu** (Prompt `BMS >>` )
 

@@ -11,8 +11,8 @@ ED4scan will present the collected data in sections for better readability. Here
 
   * **General Battery Data**
 
-    `SOC  : 100.0 % = 16.25 kWh = 129 km`
-    Battery State of Charge. The *SOC* represents the value of the *User SOC* from the BMS. The value in the dashboard will be slightly lower or higher (about +- 2%) depending on real driving conditions. The normally usable capacity (0 to 100% SOC) will be about 16.25 kWh of energy. In addition the corresponding range (and ECO mode) will be displayed, too.
+    `SOC  : 62.0, 61.6 % = 10.28 kWh = 93 km`
+    Battery State of Charge. The first *SOC* represents the value of the *User SOC* from the BMS and the second one reflects the *EVC SOC* value. The value in the dashboard will be slightly lower or higher (about +- 2%) depending on real driving conditions. The normally usable capacity (0 to 100% SOC) will be about 16.25 kWh of energy. In addition the corresponding range (and ECO mode) will be displayed, too.
 
     `rSOC : 95.2, 97.2, 97.3 %`
     These are the *realSOC* values, reflecting the real energy of the battery system. They are internal values of the BMS with a min-, average- and max-value.
@@ -25,6 +25,23 @@ ED4scan will present the collected data in sections for better readability. Here
 
     `EV   : OFF, slow CHG, 87.0, 11.5, 0.0 kW`
     Status of the EV [ON/OFF], status of HV-System [ON/OFF/slow CHG/CHG] and power values of the battery: max. capable, max. regeneration, max. charging. These values will vary by the driving condition, SOC and temperature!
+
+  * **General Battery Status**
+
+    `SOH  : 100.0%, OK`
+    The State of Health of the battery monitored by the BMS. When the state is settled it will read `OK`. Otherwise the BMS is still evaluating the current conditions and an undefined state is shown (`UNDEF`), followed by the SOH flag in HEX (like: `SOH  : 100.0%, UNDEF, E`).
+
+    `Y/M/D: 2017/4/13`
+    The production date of the battery.
+
+    `BCS  : W+AC, BHS: W+PTC`
+    List of the installed Battery Cooling / Heating System.
+    `BCS` shows the cooling abilities:
+      - `W` = water, `W+AC` = battery cooling ability with chiller by AC system (option V03)
+
+    and `BHS` an installed heater:
+      - `W+PTC` additional heater core (PTC) in water cooling loop.
+
 
   * **Cellvoltages from the BMS**
 
@@ -49,17 +66,19 @@ ED4scan will present the collected data in sections for better readability. Here
 
   * **Battery Temperatures**
 
-    `module 1:  10, 11, 11, 10, 10, 10, 10, 10, 10`  
-    `module 2:  11, 11, 11, 11, 11, 11, 10, 10, 10`  
-    `module 3:  10, 11, 10, 10, 10, 10, 10, 10, 10`   
-    `   mean : 10, min : 10, max : 11`  
+    `mean: 10, min : 10, max : 11`
+    `M 1:  10, 11, 11, 10, 10, 10, 10, 10, 10`  
+    `M 2:  11, 11, 11, 11, 11, 11, 10, 10, 10`  
+    `M 3:  10, 11, 10, 10, 10, 10, 10, 10, 10`   
+
     Temperatures of the battery system. Each Module has nine thermal sensors.
 
   * **Capacity Measurement of the BMS**
 
+    `Measured : 57.389, 57.411 (SOH)`
+    The first value will show the measured capacity, depending on the used method (CONT or dSOC). The second value is the estimated capacity reflected by the SOH algorithm. This value should be identical to the `bms soh` readout, done by another query.
     >**These values do not indicate the real charge!** They seem to be based upon reference values / temperature data **and reflect the total, electrochemical energy stored in the battery - not the usable window for driving!**
 
-    `Measured : 57.389, 57.411 (dSOC)`  
     `Estimate : 0.722 of 0.722, 0 day(s)`   
     The BMS does monitor the capacity of all individual cells during charge. It will show the number of days since the last successful measurement:  
     `0 day(s)` indicate refreshed values. This counter is reset by the BMS itself and can not manually be altered. The quality of the measurement will be estimated. Values >0.8 indicate a very good, reliable result. The quality will be improved by a large ∆SOC. During driving the actual estimate (1st value) will indicate that the BMS is keeping track of the usable capacity. If this will differer significant from the measured value the pack/cells are drifting apart - so keep an eye on the balancing...
